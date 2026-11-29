@@ -98,6 +98,7 @@
 #endpage // puts a logo on the last page
 
 /* notes
+ *
  * - the logo is read from logo.png
  * - various options can be configured in template/vars.typ
  */
