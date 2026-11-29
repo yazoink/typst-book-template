@@ -34,11 +34,11 @@
  * - year_edited: year this edition edited
  * - publisher: publisher name
  * - print_location: location of publisher
- * - extra_pages: content to put before table of contents -- set to false for
- *   none
+ * - extra_pages: content to put before table of contents -- remove or set to
+ *   false for none
  * - extra_publication_info: extra notes on the bottom of the publication info
- *   page -- set to false for none
- * - contents: toggle table of contents
+ *   page -- remove or set to false for none
+ * - contents: whether to show table of contents
  * - chapter_on_new_page: start chapters on new pages
  */
 #show: doc => book_template(
@@ -50,9 +50,9 @@
   year_written: "2026",
   year_edited: "2026",
   year_printed: "2026",
-  extra_pages: extra_pages, // remove or set to false for no extra pages
-  //contents: false, // disable table of contents
-  extra_publication_info: extra_publication_info, // remove or set to false for no extra publication info
+  extra_pages: extra_pages,
+  //contents: false,
+  extra_publication_info: extra_publication_info,
   doc,
 )
 
