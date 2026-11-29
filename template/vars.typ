@@ -5,7 +5,7 @@
 #let small_font_size = 9pt
 
 // page
-#let paper_size = "a5"
+#let paper_size = "a5" // accepts "a5" or "a6"
 #let page_margins = (x: 2cm, y: 2cm)
 #let new_chapter_spacing = 25% // spacing before content on new chapter
 
